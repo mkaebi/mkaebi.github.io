@@ -116,6 +116,19 @@ working:
       - "26th Meeting of the Brazilian Finance Society"
       - "10th Vietnam International Conference in Finance (accepted, VICIF 2026)"
 
+  - title: "Forecasting Currency Risk with Equity Options"
+    id: Forecasting_FX_risk
+    url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7777918"
+    pdf: "Forecasting_FX_risk.pdf"
+    summary: >-
+      Equity index options forecast currency risk against the US dollar: an inverted equity volatility curve precedes higher currency variance and larger moves within days, and more of that variance arriving in jumps over the following months.
+    abstract: >-
+      Equity index options forecast the risk of currencies against the US dollar, and what they forecast depends on the horizon. I combine the implied volatility term structures of the S\&P 500, EURO STOXX 50, FTSE 100 and SMI, observed by the European close, into a global equity volatility curve. In eight developed currencies, an inverted curve is followed over the next days by higher currency variance and larger moves, beyond the currency's own options. Over one to three months, it is followed by a larger share of variance arriving in jumps, mainly in European currencies. The signal selects better straddles before costs but not after them, and precedes 11\% larger hedging errors on currency options rebalanced every minute.
+    image: "papers/FX_risk.png"
+    image_ratio: "5 / 4"
+    image_alt: "The global equity volatility curve rises in the weeks before large currency moves"
+    presentations:
+
   - title: "Firm Characteristics and Stock Returns in Brazil"
     id: firm-characteristics-and-stock-returns-in-brazil
     url: "https://dx.doi.org/10.2139/ssrn.4801117"
@@ -141,8 +154,6 @@ in_progress:
   - title: "Commodity Risk in Financial Markets"
     authors: "with Josué P. A. Costa"
 
-  - title: "Equity Option Surfaces and the Jump Composition of FX Variation"
-    authors: "(draft coming soon)"
   - title: "Estimating Prices of Risk Nonparametrically"
 
 # Papers discussed at conferences, newest first.
