@@ -120,6 +120,7 @@ working:
     id: Forecasting_FX_risk
     url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7777918"
     pdf: "Forecasting_FX_risk.pdf"
+    status: "NEW WORKING PAPER"
     summary: >-
       Equity index options forecast currency risk against the US dollar: an inverted equity volatility curve precedes higher currency variance and larger moves within days, and more of that variance arriving in jumps over the following months.
     abstract: >-
